@@ -12,10 +12,9 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Flutter Demo',
+      title: 'Flutter ',
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
-        colorScheme: ColorScheme.fromSeed(seedColor: Colors.blue),
         useMaterial3: true,
       ),
       home: const HomePage(),
@@ -29,7 +28,6 @@ class HomePage extends StatelessWidget {
 
 
 
-// ฟังก์ชันช่วยสร้างตัวเลขสถิติ (ตัวเลข + ข้อความป้าย)
   Widget _stat(String number, String label) {
     return Column(
       children: [
@@ -51,13 +49,12 @@ class HomePage extends StatelessWidget {
     const String posts = '1';
     const String followers = '98';
     const String following = '500';
-    const String studentName = 'Llullull';
+    const String studentName = 'llullull';
     const String caption1 = 'สวัสดีเราชื่อม่อนนะ';
     const String caption2 = 'หิวขนม';
-
     const String galleryImage = 'https://images.squarespace-cdn.com/content/v1/6116e68bd25283458c804636/a4f34eae-11f2-40df-b86b-e77889963a74/0896_pantera_1edit+sm.jpg';
     const String galleryImage1 = 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSw8A7mI-W-tG9gOq7FQdzKDSaWlfpeJOPqQAtXSt3cZGV_a8d36ev6qje&s=10';
-
+    const String galleryImage2 = 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtq34PILmgF1n85fyxLA5FiZch-Xp4O-3KVfGfo60gAUtkYaUfXIThtXN_&s=10';
     return Scaffold(
       backgroundColor: Colors.white,
 
@@ -133,7 +130,7 @@ class HomePage extends StatelessWidget {
                     child: FilledButton(
                       onPressed: () {},
                       style: FilledButton.styleFrom(
-                        backgroundColor: const Color(0xFF4A90E2),
+                        backgroundColor: Color(0xFF2079FF),
                         foregroundColor: Colors.white,
                         shape: RoundedRectangleBorder(
                           borderRadius: BorderRadius.circular(6),
@@ -161,9 +158,6 @@ class HomePage extends StatelessWidget {
 
 
               const SizedBox(height: 12),
-
-
-
               const Row(
                 mainAxisAlignment: MainAxisAlignment.spaceEvenly,
                 children: [
@@ -171,21 +165,16 @@ class HomePage extends StatelessWidget {
                   Icon(Icons.person_pin, size: 28, color: Colors.grey),
                 ],
               ),
-
-
               const SizedBox(height: 8),
-
-
-
               GridView.count(
                 crossAxisCount: 3,
                 shrinkWrap: true,
                 physics: const NeverScrollableScrollPhysics(),
-                crossAxisSpacing: 2,
-                mainAxisSpacing: 2,
+                crossAxisSpacing: 1,
                 children: [
                   Image.network(galleryImage, fit: BoxFit.cover),
                   Image.network(galleryImage1, fit: BoxFit.cover),
+                  Image.network(galleryImage2, fit: BoxFit.cover),
                 ],
               ),
             ],
